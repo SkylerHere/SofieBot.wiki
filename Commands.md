@@ -1,6 +1,6 @@
 # SofieBot Commands (1.1.6)
 
-## ++patchnotes
+## **++patchnotes**
 ### _Shows the details of the latest update_
 
 ## ++status
