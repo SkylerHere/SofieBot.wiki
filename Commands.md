@@ -4,61 +4,61 @@
 ### _Shows the details of the latest update_
 
 ## ++status
-### Change the Bot's current status --> ++status disturb OR ++status idle, etc.
+### _Change the Bot's current status --> ++status disturb OR ++status idle, etc._
 
 ## ++playing
-### Change the Bot's current playing game --> ++playing League of Legends OR ++playing DOTA2
+### _Change the Bot's current playing game --> ++playing League of Legends OR ++playing DOTA2_
 
 ## ++announcement
-### Make an announcement in any channel you want with ease (The bot will ask some questions)
+### _Make an announcement in any channel you want with ease (The bot will ask some questions)_
 
 ## ++verify
-### Create a role called Verified and give it to someone/Give the role if it already exists --> ++verify @member
+### _Create a role called Verified and give it to someone/Give the role if it already exists --> ++verify @member_
 
 ## ++say
-### Make Sofie say anything --> ++say Good morning
+### _Make Sofie say anything --> ++say Good morning_
 
 ## ++serverstats
-### Shows the basic statistics of your server
+### _Shows the basic statistics of your server_
 
 ## ++dice
-### Roll a dice
+### _Roll a dice_
 
 ## ++useravatar
-### Get a member's avatar icon
+### _Get a member's avatar icon_
 
 ## ++userinfo
-### Get a member's info
+### _Get a member's info_
 
 ## ++purge
-### Delete a number of messages in a channel --> ++purge 20
+### _Delete a number of messages in a channel --> ++purge 20_
 
 ## ++kick
-### Kick a member --> ++kick @member
+### _Kick a member --> ++kick @member_
 
 ## ++ban
-### Ban a member --> ++ban @member
+### _Ban a member --> ++ban @member_
 
 ## ++nickname
-### Change the nickname of a member --> ++nickname @member TheirNewNickName
+### _Change the nickname of a member --> ++nickname @member TheirNewNickName_
 
 ## ++addrole
-### Give a role to a member --> ++addrole @member @role
+### _Give a role to a member --> ++addrole @member @role_
 
 ## ++delrole
-### Remove a role from a member --> ++delrole @member @role
+### _Remove a role from a member --> ++delrole @member @role_
 
 ## ++punch
-### Punch a member with a gif --> ++punch @member
+### _Punch a member with a gif --> ++punch @member_
 
 ## ++stare
-### Stare at a member with a gif --> ++stare @member
+### _Stare at a member with a gif --> ++stare @member_
 
 ## ++hug
-### Hug a member with a gif --> ++hug @member
+### _Hug a member with a gif --> ++hug @member_
 
 ## ++slap
-### Slap a member with a gif --> ++slap @member
+### _Slap a member with a gif --> ++slap @member_
 
 ## ++kiss
-### Kiss a member with a gif --> ++kiss @member
+### _Kiss a member with a gif --> ++kiss @member_
