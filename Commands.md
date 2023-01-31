@@ -1,9 +1,9 @@
 # SofieBot Commands (1.1.6)
 
-## **++patchnotes**
+## ++patchnotes
 ### _Shows the details of the latest update_
 
-## **++status**
+## ++status
 ### _Change the Bot's current status --> ++status disturb OR ++status idle, etc._
 
 ## ++playing
