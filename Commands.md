@@ -1,64 +1,64 @@
 # SofieBot Commands (1.1.6)
 
-## ++patchnotes
+## /patchnotes
 ### _Shows the details of the latest update_
 
-## ++status
-### _Change the Bot's current status --> ++status disturb OR ++status idle, etc._
+## /status
+### _Change the Bot's current status_
 
-## ++playing
-### _Change the Bot's current playing game --> ++playing League of Legends OR ++playing DOTA2_
+## /playing
+### _Change the Bot's current playing game_
 
-## ++announcement
+## /announcement
 ### _Make an announcement in any channel you want with ease (The bot will ask some questions)_
 
-## ++verify
-### _Create a role called Verified and give it to someone/Give the role if it already exists --> ++verify @member_
+## /verify
+### _Create a role called Verified and give it to someone/Give the role if it already exists_
 
-## ++say
-### _Make Sofie say anything --> ++say Good morning_
+## /say
+### _Make Sofie say anything_
 
-## ++serverstats
+## /serverstats
 ### _Shows the basic statistics of your server_
 
-## ++dice
+## /dice
 ### _Roll a dice_
 
-## ++useravatar
+## /useravatar
 ### _Get a member's avatar icon_
 
-## ++userinfo
+## /userinfo
 ### _Get a member's info_
 
-## ++purge
-### _Delete a number of messages in a channel --> ++purge 20_
+## /purge
+### _Delete a number of messages in a channel_
 
-## ++kick
-### _Kick a member --> ++kick @member_
+## /kick
+### _Kick a member_
 
-## ++ban
-### _Ban a member --> ++ban @member_
+## /ban
+### _Ban a member_
 
-## ++nickname
-### _Change the nickname of a member --> ++nickname @member TheirNewNickName_
+## /nickname
+### _Change the nickname of a member_
 
-## ++addrole
-### _Give a role to a member --> ++addrole @member @role_
+## /addrole
+### _Give a role to a member_
 
-## ++delrole
-### _Remove a role from a member --> ++delrole @member @role_
+## /delrole
+### _Remove a role from a member_
 
-## ++punch
-### _Punch a member with a gif --> ++punch @member_
+## /punch
+### _Punch a member with a gif_
 
-## ++stare
-### _Stare at a member with a gif --> ++stare @member_
+## /stare
+### _Stare at a member with a gif_
 
-## ++hug
-### _Hug a member with a gif --> ++hug @member_
+## /hug
+### _Hug a member with a gif_
 
-## ++slap
-### _Slap a member with a gif --> ++slap @member_
+## /slap
+### _Slap a member with a gif_
 
-## ++kiss
-### _Kiss a member with a gif --> ++kiss @member_
+## /kiss
+### _Kiss a member with a gif_
