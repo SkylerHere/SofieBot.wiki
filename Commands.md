@@ -1,4 +1,4 @@
-# SofieBot Commands (1.1.8)
+# SofieBot Commands (1.1.9)
 
 ## /patchnotes
 ### _Shows the details of the latest update_
