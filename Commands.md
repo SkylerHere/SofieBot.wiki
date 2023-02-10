@@ -1,7 +1,13 @@
-# SofieBot Commands (1.1.9)
+# SofieBot Commands (1.2.0)
 
 ## /patchnotes
 ### _Shows the details of the latest update_
+
+## /vote
+### _Send a link that leads to voting for SofieBot on top.gg_
+
+## /yell
+### _Yell at someone_
 
 ## /status
 ### _Change the Bot's current status_
