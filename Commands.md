@@ -1,4 +1,4 @@
-# SofieBot Commands (1.2.0)
+# SofieBot Commands (1.2.1)
 
 ## /patchnotes
 ### _Shows the details of the latest update_
@@ -56,6 +56,9 @@
 
 ## /punch
 ### _Punch a member with a gif_
+
+## /pat
+### _Pat someone with a gif_
 
 ## /stare
 ### _Stare at a member with a gif_
