@@ -1,7 +1,10 @@
-# SofieBot Commands (1.2.2)
+# SofieBot Commands (1.2.3)
 
 ## /patchnotes
 ### _Shows the details of the latest update_
+
+## /rockpaper
+### _You can play Rock Paper Scissors_
 
 ## /vote
 ### _Send a link that leads to voting for SofieBot on top.gg_
